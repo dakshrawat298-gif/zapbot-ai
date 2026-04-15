@@ -53,7 +53,7 @@ ZapBot AI is an autonomous Telegram agent that brings the power of Solana DeFi t
 
 ## 🏆 How to Test (Judges)
 
-1. Message the bot on Telegram: [Insert Your Bot Link Here e.g., @MyZapBot]
+1. Message the bot on Telegram: [https://t.me/DakshZap_bot]
 2. Type /start to see the menu.
 3. Type /zapin 0.1 and watch the magic happen!
 
